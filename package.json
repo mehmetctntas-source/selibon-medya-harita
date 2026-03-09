@@ -1,0 +1,32 @@
+{
+  "name": "turkey-conquest-game",
+  "version": "1.0.0",
+  "description": "Interactive Turkey Map Conquest Game with Socket.IO",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.17.0",
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0",
+    "puppeteer": "^24.34.0",
+    "socket.io": "^4.7.2",
+    "tiktok-live-connector": "^2.1.1-beta1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "interactive",
+    "game",
+    "turkey",
+    "map",
+    "socket.io"
+  ],
+  "author": "Mert",
+  "license": "MIT"
+}

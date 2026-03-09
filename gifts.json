@@ -1,0 +1,344 @@
+[
+    {
+        "giftId": 5655,
+        "giftName": "Rose",
+        "diamondCount": 1,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/rose_aaa_new_202007~tplv-obj.png"
+    },
+    {
+        "giftId": 5269,
+        "giftName": "TikTok",
+        "diamondCount": 1,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/tiktok_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5827,
+        "giftName": "Ice Cream",
+        "diamondCount": 1,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/ice_cream_aa~tplv-obj.png"
+    },
+    {
+        "giftId": 5585,
+        "giftName": "GG",
+        "diamondCount": 1,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/gg_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6092,
+        "giftName": "Weights",
+        "diamondCount": 1,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/weight_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6093,
+        "giftName": "Football",
+        "diamondCount": 1,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/football_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5658,
+        "giftName": "Mic",
+        "diamondCount": 5,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/microphone_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5487,
+        "giftName": "Finger Heart",
+        "diamondCount": 5,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/finger_heart_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5769,
+        "giftName": "Panda",
+        "diamondCount": 5,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/panda_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6042,
+        "giftName": "Doughnut",
+        "diamondCount": 30,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/doughnut_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6059,
+        "giftName": "Love Balloon",
+        "diamondCount": 49,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/love_balloon_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5650,
+        "giftName": "Corgi",
+        "diamondCount": 299,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/corgi_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6052,
+        "giftName": "Confetti",
+        "diamondCount": 100,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/confetti_a~tplv-obj.png"
+    },
+    {
+        "giftId": 6064,
+        "giftName": "Hand Heart",
+        "diamondCount": 100,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/hand_heart_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6054,
+        "giftName": "Butterfly",
+        "diamondCount": 169,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/butterfly_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5954,
+        "giftName": "Swan",
+        "diamondCount": 699,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/swan_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6046,
+        "giftName": "Train",
+        "diamondCount": 899,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/train_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5327,
+        "giftName": "Galaxy",
+        "diamondCount": 1000,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/galaxy_a~tplv-obj.png"
+    },
+    {
+        "giftId": 6646,
+        "giftName": "Whale",
+        "diamondCount": 2150,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/diving_whale_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5760,
+        "giftName": "Castle",
+        "diamondCount": 4999,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/castle_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6739,
+        "giftName": "Lion",
+        "diamondCount": 29999,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va-HK/2e61c37795e142347311751523e1a629.png~tplv-obj.png"
+    },
+    {
+        "giftId": 6898,
+        "giftName": "TikTok Universe",
+        "diamondCount": 34999,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/tiktok_universe_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5659,
+        "giftName": "Cotton Candy",
+        "diamondCount": 10,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/cotton_candy_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5586,
+        "giftName": "Perfume",
+        "diamondCount": 20,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/perfume_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5660,
+        "giftName": "Mirror",
+        "diamondCount": 30,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/mirror_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6049,
+        "giftName": "Heart",
+        "diamondCount": 10,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/heart_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6056,
+        "giftName": "Sunglasses",
+        "diamondCount": 199,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/sunglasses_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6057,
+        "giftName": "Crown",
+        "diamondCount": 199,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/crown_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6058,
+        "giftName": "Diamond",
+        "diamondCount": 299,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/diamond_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6060,
+        "giftName": "Necklace",
+        "diamondCount": 400,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/necklace_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6061,
+        "giftName": "Ring",
+        "diamondCount": 300,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/ring_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6062,
+        "giftName": "Yacht",
+        "diamondCount": 9888,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/yacht_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6063,
+        "giftName": "Jet",
+        "diamondCount": 5999,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/jet_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6065,
+        "giftName": "Submarine",
+        "diamondCount": 5199,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/submarine_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6066,
+        "giftName": "Private Jet",
+        "diamondCount": 4888,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/private_jet_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6067,
+        "giftName": "Super Car",
+        "diamondCount": 7000,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/super_car_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6068,
+        "giftName": "Motorcycle",
+        "diamondCount": 2988,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/motorcycle_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6069,
+        "giftName": "Gold Mine",
+        "diamondCount": 1000,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/gold_mine_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6070,
+        "giftName": "Treasure Box",
+        "diamondCount": 500,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/treasure_box_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6071,
+        "giftName": "Fireworks",
+        "diamondCount": 1088,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/fireworks_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6072,
+        "giftName": "Party",
+        "diamondCount": 200,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/party_b~tplv-obj.png"
+    },
+    {
+        "giftId": 6073,
+        "giftName": "Balloon",
+        "diamondCount": 1,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/balloon_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5630,
+        "giftName": "Panda",
+        "diamondCount": 5,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/panda_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5522,
+        "giftName": "Love",
+        "diamondCount": 49,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/love_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5523,
+        "giftName": "Rainbow",
+        "diamondCount": 100,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/rainbow_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5524,
+        "giftName": "Concert",
+        "diamondCount": 500,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/concert_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5525,
+        "giftName": "Ferris Wheel",
+        "diamondCount": 3000,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/ferris_wheel_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5526,
+        "giftName": "Carousel",
+        "diamondCount": 2020,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/carousel_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5527,
+        "giftName": "Rocket",
+        "diamondCount": 500,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/rocket_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5528,
+        "giftName": "Planet",
+        "diamondCount": 1500,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/planet_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5529,
+        "giftName": "Moon",
+        "diamondCount": 10,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/moon_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5530,
+        "giftName": "Sun",
+        "diamondCount": 50,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/sun_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5531,
+        "giftName": "Flower",
+        "diamondCount": 1,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/flower_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5532,
+        "giftName": "Chocolate",
+        "diamondCount": 10,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/chocolate_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5533,
+        "giftName": "Candy",
+        "diamondCount": 5,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/candy_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5534,
+        "giftName": "Tea",
+        "diamondCount": 50,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/tea_b~tplv-obj.png"
+    },
+    {
+        "giftId": 5535,
+        "giftName": "Coffee",
+        "diamondCount": 10,
+        "image": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/coffee_b~tplv-obj.png"
+    }
+]

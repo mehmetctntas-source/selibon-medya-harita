@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEGA MEDIA - Topraklar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000000;
+            font-family: 'Inter', sans-serif;
+            padding: 0;
+            overflow: hidden;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* BAŞLIK - GİZLENDİ */
+        .title-wrapper {
+            display: none;
+        }
+
+        .title {
+            font-family: 'Inter', sans-serif;
+            font-size: 56px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            background: linear-gradient(135deg, #27ae60 0%, #229954 50%, #1e8449 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.8));
+            animation: titleGlow 3s ease-in-out infinite;
+            position: relative;
+        }
+
+        .title::before {
+            content: 'TOPRAKLAR';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            -webkit-text-stroke: 4px #000;
+            -webkit-text-fill-color: transparent;
+            z-index: -1;
+        }
+
+        @keyframes titleGlow {
+            0%, 100% { filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.8)) brightness(1); }
+            50% { filter: drop-shadow(0 4px 20px rgba(39, 174, 96, 0.8)) brightness(1.2); }
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: #27ae60;
+            margin-top: -5px;
+            letter-spacing: 2px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        /* LİSTE */
+        .list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: clamp(8px, 1.2vw, 12px);
+            flex: 1;
+            overflow-y: auto;
+            padding: 15px;
+            margin: 0;
+        }
+
+        .list-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 20px;
+            background: #0d1020;
+            border: 2px solid transparent;
+            border-radius: 15px;
+            font-size: clamp(16px, 2.5vw, 26px);
+            font-weight: 900;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .list-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, transparent 0%, rgba(39, 174, 96, 0.1) 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .list-item:hover::before {
+            opacity: 1;
+        }
+
+        /* İLK 3 ÖZEL RENKLER */
+        .list-item:nth-child(1) {
+            border-image: linear-gradient(135deg, #ffd700, #ffed4e) 1;
+            background: #0d1020;
+        }
+
+        .list-item:nth-child(1) .rank {
+            background: linear-gradient(135deg, #ffd700, #ffed4e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.8));
+        }
+
+        .list-item:nth-child(2) {
+            border-image: linear-gradient(135deg, #c0c0c0, #e8e8e8) 1;
+            background: #0d1020;
+        }
+
+        .list-item:nth-child(2) .rank {
+            background: linear-gradient(135deg, #c0c0c0, #e8e8e8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(192, 192, 192, 0.8));
+        }
+
+        .list-item:nth-child(3) {
+            border-image: linear-gradient(135deg, #cd7f32, #e8a87c) 1;
+            background: #0d1020;
+        }
+
+        .list-item:nth-child(3) .rank {
+            background: linear-gradient(135deg, #cd7f32, #e8a87c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(205, 127, 50, 0.8));
+        }
+
+        /* DİĞER SIRALAR */
+        .list-item:nth-child(n+4) {
+            border-color: rgba(39, 174, 96, 0.3);
+        }
+
+        .rank {
+            font-family: 'Inter', sans-serif;
+            font-size: clamp(24px, 3.5vw, 40px);
+            min-width: clamp(35px, 4vw, 50px);
+            text-align: center;
+            color: #27ae60;
+            font-weight: 800;
+            text-shadow: 0 3px 6px rgba(0, 0, 0, 0.8);
+        }
+
+        .avatar-wrapper {
+            position: relative;
+        }
+
+        .avatar {
+            width: clamp(40px, 5vw, 60px);
+            height: clamp(40px, 5vw, 60px);
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #27ae60;
+            box-shadow: 0 0 15px rgba(39, 174, 96, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .list-item:nth-child(1) .avatar {
+            border-color: #ffd700;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+        }
+
+        .list-item:nth-child(2) .avatar {
+            border-color: #c0c0c0;
+            box-shadow: 0 0 20px rgba(192, 192, 192, 0.8);
+        }
+
+        .list-item:nth-child(3) .avatar {
+            border-color: #cd7f32;
+            box-shadow: 0 0 20px rgba(205, 127, 50, 0.8);
+        }
+
+        .list-item:hover .avatar {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .name {
+            flex: 1;
+            color: #fff;
+            font-size: clamp(18px, 2.8vw, 28px);
+            letter-spacing: 0.5px;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+            font-weight: 700;
+        }
+
+        .score {
+            font-family: 'Inter', sans-serif;
+            font-size: clamp(20px, 3vw, 32px);
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.8));
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .map-icon {
+            font-size: clamp(18px, 2.5vw, 28px);
+            filter: drop-shadow(0 0 10px rgba(39, 174, 96, 0.8));
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        /* BOŞ DURUM */
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #7a8aaa;
+            font-size: 24px;
+            background: rgba(13, 16, 32, 0.5);
+            border-radius: 20px;
+            border: 2px dashed rgba(39, 174, 96, 0.3);
+        }
+
+        .empty-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            opacity: 0.5;
+        }
+
+        /* SAYAÇ BADGE */
+        .count-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #27ae60, #229954);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 18px;
+            margin-top: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        /* CROWN İKONU - İLK 3 İÇİN */
+        .crown {
+            position: absolute;
+            top: -15px;
+            right: -10px;
+            font-size: 24px;
+            animation: crownFloat 2s ease-in-out infinite;
+        }
+
+        @keyframes crownFloat {
+            0%, 100% { transform: translateY(0) rotate(-10deg); }
+            50% { transform: translateY(-5px) rotate(-15deg); }
+        }
+
+        .list-item:nth-child(1) .crown {
+            filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.8));
+        }
+
+        .list-item:nth-child(2) .crown {
+            filter: drop-shadow(0 0 10px rgba(192, 192, 192, 0.8));
+        }
+
+        .list-item:nth-child(3) .crown {
+            filter: drop-shadow(0 0 10px rgba(205, 127, 50, 0.8));
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title-wrapper">
+            <div class="title">TOPRAKLAR</div>
+            <div class="subtitle">🗺️ FETHEDİLEN BÖLGELEİ 🗺️</div>
+            <span class="count-badge" id="count-badge">0/81 Toprak</span>
+        </div>
+        <ul class="list" id="leaderboard"></ul>
+    </div>
+
+    <script>
+        const TOPLAM_IL = 81;
+        let oncekiVeri = '';
+
+        function guncelle() {
+            let claimedProvinces = {};
+            
+            try {
+                const stored = localStorage.getItem('claimedProvinces');
+                if (stored) {
+                    claimedProvinces = JSON.parse(stored);
+                }
+            } catch(e) {
+                console.log('Storage erişim hatası:', e);
+            }
+            
+            const takimTopraklar = {};
+            
+            // Her ilin sahibini say
+            Object.values(claimedProvinces).forEach(data => {
+                if (!takimTopraklar[data.username]) {
+                    takimTopraklar[data.username] = {
+                        name: data.displayName,
+                        avatar: data.avatar,
+                        count: 0,
+                        color: data.color
+                    };
+                }
+                takimTopraklar[data.username].count++;
+            });
+            
+            // Sırala - İLK 15 KİŞİ
+            const sirali = Object.values(takimTopraklar)
+                .sort((a, b) => b.count - a.count)
+                .slice(0, 15);
+            
+            // Veriyi string'e çevir ve karşılaştır
+            const yeniVeri = JSON.stringify(sirali);
+            
+            // Eğer veri değişmediyse, güncelleme yapma
+            if (yeniVeri === oncekiVeri) {
+                return;
+            }
+            
+            oncekiVeri = yeniVeri;
+            
+            const list = document.getElementById('leaderboard');
+            const countBadge = document.getElementById('count-badge');
+            
+            // Toplam fethedilen il sayısı
+            const toplamFethedilen = Object.keys(claimedProvinces).length;
+            countBadge.textContent = `${toplamFethedilen}/${TOPLAM_IL} Toprak`;
+            
+            list.innerHTML = '';
+            
+            if (sirali.length === 0) {
+                list.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-icon">🗺️</div>
+                        <div>Henüz toprak alınmadı</div>
+                        <div style="font-size: 18px; margin-top: 10px; opacity: 0.7;">İlk fetihçi ol ve toprakları ele geçir!</div>
+                    </div>
+                `;
+                return;
+            }
+            
+            sirali.forEach((t, index) => {
+                const li = document.createElement('li');
+                li.className = 'list-item';
+                
+                // Avatar kontrolü ve hata yönetimi
+                const avatarUrl = t.avatar || 'https://i.pravatar.cc/150';
+                
+                // İlk 3'e crown ekle
+                const crownHTML = index < 3 ? '<span class="crown">👑</span>' : '';
+                
+                li.innerHTML = `
+                    <div class="rank">${index + 1}</div>
+                    <div class="avatar-wrapper">
+                        <img src="${avatarUrl}" class="avatar" alt="${t.name}" onerror="this.src='https://i.pravatar.cc/150'">
+                        ${crownHTML}
+                    </div>
+                    <div class="name">${t.name}</div>
+                    <div class="score">
+                        ${t.count}/${TOPLAM_IL}
+                        <span class="map-icon">🗺️</span>
+                    </div>
+                `;
+                list.appendChild(li);
+            });
+        }
+
+        // İlk yükleme
+        guncelle();
+
+        // Her saniye kontrol et (sadece değişiklik varsa güncelle)
+        setInterval(guncelle, 1000);
+
+        // localStorage değişikliklerini dinle
+        window.addEventListener('storage', (e) => {
+            if (e.key === 'claimedProvinces') {
+                guncelle();
+            }
+        });
+    </script>
+</body>
+</html>

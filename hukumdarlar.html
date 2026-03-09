@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEGA MEDIA - Hükümdarlar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000000;
+            font-family: 'Inter', sans-serif;
+            padding: 0;
+            overflow: hidden;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+            margin: 0;
+        }
+
+        /* BAŞLIK - GİZLENDİ */
+        .title-wrapper {
+            display: none;
+        }
+
+        .title {
+            font-family: 'Inter', sans-serif;
+            font-size: 56px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            background: linear-gradient(135deg, #4fc3f7 0%, #1a73e8 50%, #0d47a1 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.8));
+            animation: titleGlow 3s ease-in-out infinite;
+            position: relative;
+        }
+
+        .title::before {
+            content: 'HÜKÜMDARLAR';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            -webkit-text-stroke: 4px #000;
+            -webkit-text-fill-color: transparent;
+            z-index: -1;
+        }
+
+        @keyframes titleGlow {
+
+            0%,
+            100% {
+                filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.8)) brightness(1);
+            }
+
+            50% {
+                filter: drop-shadow(0 4px 20px rgba(79, 195, 247, 0.8)) brightness(1.2);
+            }
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: #4fc3f7;
+            margin-top: -5px;
+            letter-spacing: 2px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        /* LİSTE */
+        .list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: clamp(8px, 1.2vw, 12px);
+            flex: 1;
+            overflow-y: auto;
+            padding: 15px;
+            margin: 0;
+        }
+
+        .list-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px 20px;
+            background: #0d1020;
+            border: 2px solid transparent;
+            border-radius: 15px;
+            font-size: clamp(16px, 2.5vw, 26px);
+            font-weight: 900;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .list-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, transparent 0%, rgba(79, 195, 247, 0.1) 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .list-item:hover::before {
+            opacity: 1;
+        }
+
+        /* İLK 3 ÖZEL RENKLER */
+        .list-item:nth-child(1) {
+            border-image: linear-gradient(135deg, #ffd700, #ffed4e) 1;
+            background: #0d1020;
+            height: clamp(80px, 10vw, 100px);
+            /* Daha büyük */
+        }
+
+        .list-item:nth-child(1) .rank {
+            background: linear-gradient(135deg, #ffd700, #ffed4e);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.8));
+        }
+
+        .list-item:nth-child(1) .name {
+            font-size: clamp(24px, 4vw, 36px);
+            /* Daha büyük isim */
+            color: #ffd700;
+            text-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+        }
+
+        .list-item:nth-child(1) .score {
+            font-size: clamp(28px, 4vw, 40px);
+        }
+
+        .list-item:nth-child(2) {
+            border-image: linear-gradient(135deg, #c0c0c0, #e8e8e8) 1;
+            background: #0d1020;
+            height: clamp(70px, 9vw, 90px);
+        }
+
+        .list-item:nth-child(2) .rank {
+            background: linear-gradient(135deg, #c0c0c0, #e8e8e8);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(192, 192, 192, 0.8));
+        }
+
+        .list-item:nth-child(2) .name {
+            font-size: clamp(22px, 3.5vw, 32px);
+            color: #c0c0c0;
+            text-shadow: 0 0 15px rgba(192, 192, 192, 0.6);
+        }
+
+        .list-item:nth-child(2) .score {
+            font-size: clamp(26px, 3.5vw, 36px);
+        }
+
+        .list-item:nth-child(3) {
+            border-image: linear-gradient(135deg, #cd7f32, #e8a87c) 1;
+            background: #0d1020;
+            height: clamp(65px, 8vw, 85px);
+        }
+
+        .list-item:nth-child(3) .rank {
+            background: linear-gradient(135deg, #cd7f32, #e8a87c);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(205, 127, 50, 0.8));
+        }
+
+        .list-item:nth-child(3) .name {
+            font-size: clamp(20px, 3.2vw, 30px);
+            color: #cd7f32;
+            text-shadow: 0 0 15px rgba(205, 127, 50, 0.6);
+        }
+
+        .list-item:nth-child(3) .score {
+            font-size: clamp(24px, 3.2vw, 34px);
+        }
+
+        /* DİĞER SIRALAR */
+        .list-item:nth-child(n+4) {
+            border-color: rgba(79, 195, 247, 0.3);
+        }
+
+        .rank {
+            font-family: 'Inter', sans-serif;
+            font-size: clamp(24px, 3.5vw, 40px);
+            min-width: clamp(35px, 4vw, 50px);
+            text-align: center;
+            color: #4fc3f7;
+            font-weight: 800;
+            text-shadow: 0 3px 6px rgba(0, 0, 0, 0.8);
+        }
+
+        .avatar-wrapper {
+            position: relative;
+        }
+
+        .avatar {
+            width: clamp(40px, 5vw, 60px);
+            height: clamp(40px, 5vw, 60px);
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #4fc3f7;
+            box-shadow: 0 0 15px rgba(79, 195, 247, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .list-item:nth-child(1) .avatar {
+            border-color: #ffd700;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+        }
+
+        .list-item:nth-child(2) .avatar {
+            border-color: #c0c0c0;
+            box-shadow: 0 0 20px rgba(192, 192, 192, 0.8);
+        }
+
+        .list-item:nth-child(3) .avatar {
+            border-color: #cd7f32;
+            box-shadow: 0 0 20px rgba(205, 127, 50, 0.8);
+        }
+
+        .list-item:hover .avatar {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .name {
+            flex: 1;
+            min-width: 0;
+            /* Flexbox overflow için gerekli */
+            color: #fff;
+            font-size: clamp(18px, 2.8vw, 28px);
+            letter-spacing: 0.5px;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+            font-weight: 700;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+
+        .score {
+            font-family: 'Inter', sans-serif;
+            font-size: clamp(20px, 3vw, 32px);
+            background: linear-gradient(135deg, #ffd700, #ffed4e);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.8));
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-shrink: 0;
+            /* Sıkışmayı önle */
+            min-width: fit-content;
+            /* Minimum genişlik sağla */
+        }
+
+
+        .trophy {
+            font-size: clamp(18px, 2.5vw, 28px);
+            /* Trophy emoji olduğu için text-fill-color transparent olmamalı */
+            -webkit-text-fill-color: initial;
+            background: none;
+            animation: bounce 2s ease-in-out infinite;
+            display: inline-block;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-5px);
+            }
+        }
+
+        /* BOŞ DURUM */
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #7a8aaa;
+            font-size: 24px;
+            background: rgba(13, 16, 32, 0.5);
+            border-radius: 20px;
+            border: 2px dashed rgba(79, 195, 247, 0.3);
+        }
+
+        .empty-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            opacity: 0.5;
+        }
+
+        /* SAYAÇ BADGE */
+        .count-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #1a73e8, #0d47a1);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 18px;
+            margin-top: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        /* CROWN İKONU - İLK 3 İÇİN */
+        .crown {
+            position: absolute;
+            top: -15px;
+            right: -10px;
+            font-size: 24px;
+            animation: crownFloat 2s ease-in-out infinite;
+        }
+
+        @keyframes crownFloat {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(-10deg);
+            }
+
+            50% {
+                transform: translateY(-5px) rotate(-15deg);
+            }
+        }
+
+        .list-item:nth-child(1) .crown {
+            filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.8));
+        }
+
+        .list-item:nth-child(2) .crown {
+            filter: drop-shadow(0 0 10px rgba(192, 192, 192, 0.8));
+        }
+
+        .list-item:nth-child(3) .crown {
+            filter: drop-shadow(0 0 10px rgba(205, 127, 50, 0.8));
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="title-wrapper">
+            <div class="title">HÜKÜMDARLAR</div>
+            <div class="subtitle">⚔️ FETİH LİSTESİ ⚔️</div>
+            <span class="count-badge" id="count-badge">0 Hükümdar</span>
+        </div>
+        <ul class="list" id="leaderboard"></ul>
+    </div>
+
+    <script>
+        let oncekiVeri = '';
+        let scrollInterval;
+        let scrollTimeout;
+        let fadeTimeout;
+        let isAnimating = false;
+
+        function guncelle() {
+            const hukumdarlar = JSON.parse(localStorage.getItem('hukumdarListesi')) || [];
+            // ✅ LİMİT KALDIRILDI (Hepsini göster)
+            const sirali = [...hukumdarlar].sort((a, b) => b.sayi - a.sayi);
+
+            // Veriyi string'e çevir ve karşılaştır
+            const yeniVeri = JSON.stringify(sirali);
+
+            // Eğer veri değişmediyse, RE-RENDER YAPMA AMA SCROLL DEVAM ETSİN
+            if (yeniVeri === oncekiVeri) {
+                return;
+            }
+
+            oncekiVeri = yeniVeri;
+
+            const list = document.getElementById('leaderboard');
+            const countBadge = document.getElementById('count-badge');
+
+            // Sayacı güncelle
+            if (countBadge) countBadge.textContent = `${sirali.length} Hükümdar`;
+
+            // Listeyi oluştururken mevcut scroll pozisyonunu korumaya çalışma, 
+            // veri değiştiyse baştan başlasın (User experience tercihi)
+
+            // Animasyonları temizle
+            resetScrollAnimation();
+
+            list.innerHTML = '';
+
+            if (sirali.length === 0) {
+                list.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-icon">👑</div>
+                        <div>Henüz hükümdar yok</div>
+                        <div style="font-size: 18px; margin-top: 10px; opacity: 0.7;">İlk fatih olmak için haritayı fethedin!</div>
+                    </div>
+                `;
+                return;
+            }
+
+            sirali.forEach((h, index) => {
+                const li = document.createElement('li');
+                li.className = 'list-item';
+                li.style.setProperty('--index', index);
+
+                // Avatar kontrolü ve hata yönetimi
+                const avatarUrl = h.avatar || 'https://i.pravatar.cc/150';
+
+                // İlk 3'e crown ekle
+                const crownHTML = index < 3 ? '<span class="crown">👑</span>' : '';
+
+                li.innerHTML = `
+                    <div class="rank">${index + 1}</div>
+                    <div class="avatar-wrapper">
+                        <img src="${avatarUrl}" class="avatar" alt="${h.takim || 'Hükümdar'}" onerror="this.src='https://i.pravatar.cc/150'">
+                        ${crownHTML}
+                    </div>
+                    <div class="name">${h.takim || 'İsimsiz'}</div>
+                    <div class="score">
+                        ${h.sayi || 0}
+                        <span class="trophy" style="opacity: 1;">🏆</span>
+                    </div>
+                `;
+                list.appendChild(li);
+            });
+
+            // ✅ SCROLL KONTROLÜ
+            if (sirali.length > 10) {
+                startScrollCycle(list);
+            } else {
+                list.style.overflowY = 'auto'; // Manuel scroll
+                list.style.opacity = '1';
+            }
+        }
+
+        function resetScrollAnimation() {
+            clearTimeout(scrollTimeout);
+            clearInterval(scrollInterval);
+            clearTimeout(fadeTimeout);
+
+            const list = document.getElementById('leaderboard');
+            if (list) {
+                list.style.transition = 'none';
+                list.style.opacity = '1';
+                list.scrollTop = 0;
+            }
+        }
+
+        function startScrollCycle(list) {
+            // Hazırlık
+            list.style.overflowY = 'hidden'; // Otomatik scroll için gizle
+            list.scrollTop = 0;
+            list.style.opacity = '1';
+            list.style.transition = 'opacity 0.5s ease-in-out';
+
+            // 1. BAŞTA BEKLE (5 Saniye)
+            scrollTimeout = setTimeout(() => {
+                const totalScroll = list.scrollHeight - list.clientHeight;
+                if (totalScroll <= 0) return;
+
+                // 2. AŞAĞI DOĞRU KAY (Yavaşça)
+                // Pixel per frame (Hız ayarı: 0.5 = Yavaş, 1 = Normal, 2 = Hızlı)
+                const speed = 0.8;
+                let currentScroll = 0;
+
+                scrollInterval = setInterval(() => {
+                    currentScroll += speed;
+                    list.scrollTop = currentScroll;
+
+                    // Sonuna gelince
+                    if (currentScroll >= totalScroll) {
+                        clearInterval(scrollInterval);
+
+                        // 3. SONDA BEKLE (1 Saniye)
+                        scrollTimeout = setTimeout(() => {
+                            // 4. FADE OUT
+                            list.style.opacity = '0';
+
+                            fadeTimeout = setTimeout(() => {
+                                // 5. BAŞA DÖN
+                                list.scrollTop = 0;
+
+                                // 6. FADE IN
+                                list.style.opacity = '1';
+
+                                // 7. DÖNGÜYÜ TEKRARLA (5sn bekleme startScrollCycle başında var)
+                                // Ancak startScrollCycle tekrar çağrıldığında scrollTop=0 yapıyor hemen.
+                                // Fade-in efekti görünmesi için az bekleyip döngüyü yeniden kuralım.
+
+                                scrollTimeout = setTimeout(() => {
+                                    startScrollCycle(list);
+                                }, 500); // Fade in tamamlanınca döngü fonksiyonunu tekrar çağır (O da 5sn bekleyecek)
+
+                            }, 500); // Fade out süresi (CSS transition ile uyumlu)
+
+                        }, 2000); // Sonda bekleme süresi
+                    }
+                }, 20); // 20ms'de bir güncelle (50fps)
+
+            }, 5000); // Başta bekleme süresi
+        }
+
+        // İlk yükleme
+        guncelle();
+
+        // Her saniye kontrol et
+        setInterval(guncelle, 1000);
+
+        // localStorage değişikliklerini dinle
+        window.addEventListener('storage', (e) => {
+            if (e.key === 'hukumdarListesi') {
+                guncelle();
+            }
+        });
+    </script>
+</body>
+
+</html>
